@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-05T03:08:36.192Z",
+  "exportedAt": "2026-12-05T21:10:05.982Z",
   "protocolState": {
     "currentEpochNumber": 8,
     "liveEntryKey": "manual-1786747534818",
@@ -2100,6 +2100,22 @@
         "link": "https://x.com/1xharsh/status/2111144928961352035?s=20"
       },
       {
+        "id": "tweet-epoch-25-day-1-1",
+        "targetKey": "epoch-25",
+        "kind": "day",
+        "dayNumber": 1,
+        "variant": 1,
+        "link": "https://x.com/1xharsh/status/2128854838775517670?a=85dBpfrtwGZWH5l7on8&s=20"
+      },
+      {
+        "id": "tweet-epoch-25-day-2-1",
+        "targetKey": "epoch-25",
+        "kind": "day",
+        "dayNumber": 2,
+        "variant": 1,
+        "link": "https://x.com/1xharsh/status/2129220748883694012?a=oeqpRzvC5MHSG69_zUo&s=20"
+      },
+      {
         "id": "tweet-epoch-24-day-1-1",
         "targetKey": "epoch-24",
         "kind": "day",
@@ -2500,12 +2516,12 @@
         "link": "https://x.com/1xharsh/status/2128491443660706264?a=DzxsBfQng6pdpfx8Bbc&s=20"
       },
       {
-        "id": "tweet-epoch-25-day-1-1",
-        "targetKey": "epoch-25",
-        "kind": "day",
-        "dayNumber": 1,
+        "id": "tweet-epoch-24-wallet-0-1",
+        "targetKey": "epoch-24",
+        "kind": "wallet",
+        "dayNumber": 0,
         "variant": 1,
-        "link": "https://x.com/1xharsh/status/2128854838775517670?a=85dBpfrtwGZWH5l7on8&s=20"
+        "link": "https://x.com/1xharsh/status/2129322350298722509?a=g0Qc8eW5WW_KNV_zWIE&s=20"
       }
     ],
     "engagementOverrides": [
@@ -2634,6 +2650,13 @@
         "qrtComment": 0,
         "onlyQrt": 0,
         "onlyComment": 0
+      },
+      {
+        "id": "engagement-1796498804039",
+        "targetKey": "epoch-24",
+        "qrtComment": 30,
+        "onlyQrt": 50,
+        "onlyComment": 316
       }
     ],
     "drawRecords": [
@@ -3454,6 +3477,36 @@
           }
         ],
         "mark": "#075"
+      },
+      {
+        "token": 76,
+        "title": "GM 24.1",
+        "epochName": "24",
+        "edition": "20 EDITIONS",
+        "os": "https://opensea.io/item/ethereum/0x9bb456e4c65e2d017d755e058b1652b1d225a856/76",
+        "image": "web_assets/epoch24.1.webm",
+        "partnerArtists": [
+          {
+            "displayName": "Ni",
+            "handle": "nipetrov"
+          }
+        ],
+        "mark": "#076"
+      },
+      {
+        "token": 77,
+        "title": "GM 24.2",
+        "epochName": "24",
+        "edition": "33 EDITIONS",
+        "os": "https://opensea.io/item/ethereum/0x9bb456e4c65e2d017d755e058b1652b1d225a856/77",
+        "image": "web_assets/epoch24.2.webm",
+        "partnerArtists": [
+          {
+            "displayName": "Ni",
+            "handle": "nipetrov"
+          }
+        ],
+        "mark": "#077"
       }
     ],
     "tradeListings": [],
@@ -4823,7 +4876,7 @@
         "key": "epoch-24",
         "name": "Epoch 24",
         "minted": 0,
-        "eligible": 0,
+        "eligible": 53,
         "type": "standard"
       },
       {
