@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-07T16:23:04.643Z",
+  "exportedAt": "2026-12-09T00:37:47.032Z",
   "protocolState": {
     "currentEpochNumber": 8,
     "liveEntryKey": "manual-1786747534818",
@@ -348,6 +348,20 @@
         "recipients": "@1xharsh | 0x0f94325DCc0e118fb3454Bceff6bcd814aD2b58f | 1",
         "start": "2026-10-15T04:30:00.000Z",
         "end": "2026-10-15T05:30:00.000Z"
+      },
+      {
+        "id": "manual-1796776179043",
+        "createdAt": "2026-12-09T00:29:39.043Z",
+        "name": "Special 11",
+        "manualStatus": "complete",
+        "phase": "Special",
+        "eligibility": "GM",
+        "daysNeeded": 1,
+        "editionSize": 11,
+        "minted": 11,
+        "recipients": "@convobrianhere | 0xE85041b675b616f635798A63db467289E5aA1E4D | 1\n@0xjcurve | 0xfC6116F1835228824FF53ea80A0A1842a736a3Ce | 1\n@suparno67 | 0x89D53e8612E8416bf960Dc9444ce0e2a0878a582 | 1\n@monsta_angelb | 0xc375cF546497944020B4aB75F7167a2415554312 | 1\n@Chumwizards | 0x0183645e27c363ED2D1a3E8B036B0877d7882f52 | 1\n@NFTMike42 | 0xE6148d5b54D51ed4E13a9b9a342b9737b18Bfa42 | 1\n@DtheletterD | 0xB867Ba86746b4B3268508b014a3fEFD2a938cB27 | 1\n@__causasui | 0x580e995fae05482f82ae444e60a0984f23b8daf9 | 1\n@kingxerox5 | 0x33de1135ccd8d60b9d78ce4ce92229705ae9c6dd | 1\n@graffitiongrave | 0x5c87758be1ebe8e18b82a535290b0e8525258a43 | 1\n@MasterMinion2 | 0x2F1639A9FB465Ef5331B4CDf3A43F2C5d0687dD4 | 1",
+        "start": "2026-12-07T00:13:00.000Z",
+        "end": "2026-12-08T00:13:00.000Z"
       }
     ],
     "eligibilityOverrides": [
@@ -2538,6 +2552,14 @@
         "dayNumber": 4,
         "variant": 1,
         "link": "https://x.com/1xharsh/status/2129945776801341578?a=OBgWxk-HFDUBho7ih38&s=20"
+      },
+      {
+        "id": "tweet-epoch-25-day-5-1",
+        "targetKey": "epoch-25",
+        "kind": "day",
+        "dayNumber": 5,
+        "variant": 1,
+        "link": "https://x.com/1xharsh/status/2130307409566634428?a=OeaandX7H5ZYx8kBUBU&s=20"
       }
     ],
     "engagementOverrides": [
@@ -3523,6 +3545,16 @@
           }
         ],
         "mark": "#077"
+      },
+      {
+        "token": 78,
+        "title": "Special 11.0",
+        "epochName": "Special 11",
+        "edition": "11 EDITIONS",
+        "os": "https://opensea.io/item/ethereum/0x9bb456e4c65e2d017d755e058b1652b1d225a856/78",
+        "image": "web_assets/special11.webm",
+        "partnerArtists": [],
+        "mark": "#078"
       }
     ],
     "tradeListings": [],
@@ -4910,6 +4942,22 @@
         "minted": 0,
         "eligible": 0,
         "type": "standard"
+      },
+      {
+        "id": "manual-1796776179043",
+        "createdAt": "2026-12-09T00:29:39.043Z",
+        "name": "Special 11",
+        "manualStatus": "complete",
+        "phase": "Special",
+        "eligibility": "GM",
+        "daysNeeded": 1,
+        "editionSize": 11,
+        "minted": 11,
+        "recipients": "@convobrianhere | 0xE85041b675b616f635798A63db467289E5aA1E4D | 1\n@0xjcurve | 0xfC6116F1835228824FF53ea80A0A1842a736a3Ce | 1\n@suparno67 | 0x89D53e8612E8416bf960Dc9444ce0e2a0878a582 | 1\n@monsta_angelb | 0xc375cF546497944020B4aB75F7167a2415554312 | 1\n@Chumwizards | 0x0183645e27c363ED2D1a3E8B036B0877d7882f52 | 1\n@NFTMike42 | 0xE6148d5b54D51ed4E13a9b9a342b9737b18Bfa42 | 1\n@DtheletterD | 0xB867Ba86746b4B3268508b014a3fEFD2a938cB27 | 1\n@__causasui | 0x580e995fae05482f82ae444e60a0984f23b8daf9 | 1\n@kingxerox5 | 0x33de1135ccd8d60b9d78ce4ce92229705ae9c6dd | 1\n@graffitiongrave | 0x5c87758be1ebe8e18b82a535290b0e8525258a43 | 1\n@MasterMinion2 | 0x2F1639A9FB465Ef5331B4CDf3A43F2C5d0687dD4 | 1",
+        "start": "2026-12-07T00:13:00.000Z",
+        "end": "2026-12-08T00:13:00.000Z",
+        "key": "manual-1796776179043",
+        "type": "manual"
       },
       {
         "epoch": 26,
