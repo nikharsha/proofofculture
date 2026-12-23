@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-23T04:59:25.115Z",
+  "exportedAt": "2026-12-23T21:14:57.615Z",
   "protocolState": {
     "currentEpochNumber": 8,
     "liveEntryKey": "manual-1786747534818",
@@ -2807,6 +2807,13 @@
         "qrtComment": 30,
         "onlyQrt": 50,
         "onlyComment": 316
+      },
+      {
+        "id": "engagement-1798060425468",
+        "targetKey": "epoch-25",
+        "qrtComment": 37,
+        "onlyQrt": 46,
+        "onlyComment": 132
       }
     ],
     "drawRecords": [
@@ -2939,6 +2946,16 @@
         "drawDate": "2026-10-16T17:00:00.000Z",
         "drawMode": "Manual",
         "winnerList": "@0xjcurve @absurdeity @Chumwizards @DtheletterD @happylolohappy0 @liapsart @moonzoey_zuu @rain41 @SecretariYat @wagmiforreal @x3n1n"
+      },
+      {
+        "id": "draw-1798060361348",
+        "epoch": "25",
+        "editionSize": 5,
+        "eligibleCount": 15,
+        "drawOutput": "5",
+        "drawDate": "2026-12-23T21:11:00.000Z",
+        "drawMode": "Manual",
+        "winnerList": "@convobrianhere @DankyHashpantz @NFTMike42 @VSTRVL_FFF @x3n1n"
       }
     ],
     "opsChecklist": {},
@@ -3667,6 +3684,36 @@
         "image": "web_assets/special11.webm",
         "partnerArtists": [],
         "mark": "#078"
+      },
+      {
+        "token": 79,
+        "title": "GM 25.1",
+        "epochName": "25",
+        "edition": "1/1",
+        "os": "https://opensea.io/item/ethereum/0x9bb456e4c65e2d017d755e058b1652b1d225a856/79",
+        "image": "web_assets/epoch25.1.webm",
+        "partnerArtists": [
+          {
+            "displayName": "👑KING XEROX👑",
+            "handle": "kingxerox5"
+          }
+        ],
+        "mark": "#079"
+      },
+      {
+        "token": 80,
+        "title": "GM 25.2",
+        "epochName": "25",
+        "edition": "4 EDITIONS",
+        "os": "https://opensea.io/item/ethereum/0x9bb456e4c65e2d017d755e058b1652b1d225a856/80",
+        "image": "web_assets/epoch25.2.webm",
+        "partnerArtists": [
+          {
+            "displayName": "👑KING XEROX👑",
+            "handle": "kingxerox5"
+          }
+        ],
+        "mark": "#080"
       }
     ],
     "tradeListings": [],
