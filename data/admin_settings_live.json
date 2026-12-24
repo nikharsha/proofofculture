@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-23T21:14:57.615Z",
+  "exportedAt": "2026-12-24T13:16:56.736Z",
   "protocolState": {
     "currentEpochNumber": 8,
     "liveEntryKey": "manual-1786747534818",
@@ -2672,6 +2672,14 @@
         "dayNumber": 1,
         "variant": 1,
         "link": "https://x.com/1xharsh/status/2135384363365773510?a=6Y1wFH0TMwa7zSdTSsw&s=20"
+      },
+      {
+        "id": "tweet-epoch-26-day-2-1",
+        "targetKey": "epoch-26",
+        "kind": "day",
+        "dayNumber": 2,
+        "variant": 1,
+        "link": "https://x.com/1xharsh/status/2135738447222452342?M5=jK5G3iYa7lOV7zKRA9o&s=20"
       }
     ],
     "engagementOverrides": [
@@ -5098,8 +5106,8 @@
         "cumulativePlanned": 1041,
         "key": "epoch-25",
         "name": "Epoch 25",
-        "minted": 0,
-        "eligible": 0,
+        "minted": 5,
+        "eligible": 5,
         "type": "standard"
       },
       {
