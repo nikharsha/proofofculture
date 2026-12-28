@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-24T13:16:56.736Z",
+  "exportedAt": "2026-12-28T16:17:58.335Z",
   "protocolState": {
     "currentEpochNumber": 8,
     "liveEntryKey": "manual-1786747534818",
@@ -2680,6 +2680,46 @@
         "dayNumber": 2,
         "variant": 1,
         "link": "https://x.com/1xharsh/status/2135738447222452342?M5=jK5G3iYa7lOV7zKRA9o&s=20"
+      },
+      {
+        "id": "tweet-epoch-26-day-3-1",
+        "targetKey": "epoch-26",
+        "kind": "day",
+        "dayNumber": 3,
+        "variant": 1,
+        "link": "https://x.com/1xharsh/status/2136105363544195514?9W=Nb7gnI2aRiMw4ViEghs&s=20"
+      },
+      {
+        "id": "tweet-epoch-26-day-4-1",
+        "targetKey": "epoch-26",
+        "kind": "day",
+        "dayNumber": 4,
+        "variant": 1,
+        "link": "https://x.com/1xharsh/status/2136462719737840037?M5=cXGfwrNZaXAkQ_u16LQ&s=20"
+      },
+      {
+        "id": "tweet-epoch-26-day-5-1",
+        "targetKey": "epoch-26",
+        "kind": "day",
+        "dayNumber": 5,
+        "variant": 1,
+        "link": "https://x.com/1xharsh/status/2136835173043896761?2A=ekZMo_kEH8BjEIQtCJE&s=20"
+      },
+      {
+        "id": "tweet-epoch-26-day-6-1",
+        "targetKey": "epoch-26",
+        "kind": "day",
+        "dayNumber": 6,
+        "variant": 1,
+        "link": "https://x.com/1xharsh/status/2137198818722762945?9W=R6KpRAiUQMrsH_osObk&s=20"
+      },
+      {
+        "id": "tweet-epoch-26-day-7-1",
+        "targetKey": "epoch-26",
+        "kind": "day",
+        "dayNumber": 7,
+        "variant": 1,
+        "link": "https://x.com/1xharsh/status/2137550134045225254?Ow=OwqTqzvklsCuDd-PFig&s=20"
       }
     ],
     "engagementOverrides": [
